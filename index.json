@@ -1,0 +1,43 @@
+{
+ "schema": "civic-perks.osm-places/country/2/index",
+ "country": {
+  "iso": "WF",
+  "name": "Wallis et Futuna"
+ },
+ "at": "2026-12-07T19:52:46Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 509,
+ "parts": [
+  {
+   "file": "places/part-0001.json",
+   "count": 509,
+   "bytes": 37338,
+   "south": -14.3629,
+   "north": -13.2048
+  }
+ ],
+ "bytes": 37338,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind]",
+ "cities": {
+  "count": 70,
+  "parts": [
+   {
+    "file": "cities/part-0001.json",
+    "count": 70,
+    "bytes": 4944,
+    "south": -14.3594,
+    "north": -13.2214
+   }
+  ],
+  "bytes": 4944,
+  "row": "[id, lat, lon, name, kind]",
+  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot"
+ },
+ "repository": "civic-perks-osm-wf",
+ "repositoryOf": 1,
+ "repositoryIndex": 1,
+ "cells": 135
+}
