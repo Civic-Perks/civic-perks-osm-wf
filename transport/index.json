@@ -1,0 +1,30 @@
+{
+ "schema": "civic-perks.osm-transport/country/1",
+ "country": {
+  "iso": "WF",
+  "name": "Wallis et Futuna"
+ },
+ "at": "2026-12-22T04:05:53Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 3,
+ "parts": [
+  {
+   "file": "transport/stops/part-0001.json",
+   "count": 3,
+   "bytes": 464,
+   "south": -13.2894,
+   "north": -13.257
+  }
+ ],
+ "bytes": 464,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind, mode, routeIds[]]",
+ "routes": {
+  "count": 0,
+  "parts": [],
+  "bytes": 0,
+  "row": "[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]"
+ }
+}
